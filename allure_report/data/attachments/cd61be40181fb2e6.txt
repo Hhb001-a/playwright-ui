@@ -1,0 +1,5 @@
+for each--start: 打开添加项目页
+新增项目名称: ef5a0c153ede406e8d0d88e13
+获取页面 table 表格-项目名称列全部内容: ['ef5a0c153ede406e8d0d88e13', 'a79eefe4d03a4769bbbf0db78', '8b11bd88e5c64a428e59ea7e6', '87977b05b9974c6788b55c884', 'a1069a14bf1449b3bd7cbba70', '6eb913ea8fbc42248c451a250', '61419b2d14f741bf8c963cea7', 'da374e58b7a44eeea24b9f366', 'ba0c5653f70343869de254932', 'bdf7d42c4f8041baa35236967', 'c604f457921540d5a33e701bc', '12b8ea8f4d9c4d15bb7d966ba', '6160902f94e04462bd6594b36', 'e690947a16744f9ab22921959', '03af917027044980ab5ae7d6e']
+for each--end: 后置操作
+capture_screenshot:False
